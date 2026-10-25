@@ -75,8 +75,8 @@ Getting started is easier than you think! Here's how:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/sh13y/GR-Installment-Manager.git
-   cd gr-installment-manager
+   git clone https://github.com/sankalpa2002/GR_Installment_Manager.git
+   cd GR_Installment_Manager
    ```
 
 2. **Install dependencies**
